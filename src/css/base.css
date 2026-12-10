@@ -56,7 +56,7 @@ a:focus-visible { outline: 3px solid var(--foco, #1A5FB4); outline-offset: 3px; 
 
 /* Contacto */
 .contacto { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
-.contacto li { display: grid; gap: .1rem; }
+.contacto li { display: grid; gap: .1rem; justify-items: start; }
 .contacto__etiqueta { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--texto-suave); }
 .contacto a { display: inline-block; padding: .35rem 0; font-weight: 500; }
 
@@ -113,7 +113,7 @@ main { display: block; }
 .datos-pedido dt { font-weight: 600; }
 .datos-pedido dd { margin: 0; }
 .cotizar { background: var(--fondo-alterno); max-width: none; }
-.cotizar > * { max-width: 68rem; margin-left: auto; margin-right: auto; }
+.cotizar > * { max-width: 66rem; margin-left: auto; margin-right: auto; }
 
 @media (min-width: 40rem) {
   .productos { grid-template-columns: repeat(2, 1fr); }

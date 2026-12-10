@@ -1,13 +1,57 @@
 /* LAMOUSELINNE — colores y tipografías de la marca.
-   PROVISORIO: valores neutros hasta recibir el logo y los colores reales de Lamouselinne.
-   Cambiar SOLO aquí; no copiar estos valores a lakaffe.css. */
+   Color característico: DORADO (confirmado por la dueña).
+   Los tonos exactos son una propuesta: si el logo trae un dorado distinto,
+   se cambian SOLO aquí. No copiar estos valores a lakaffe.css. */
 :root {
-  --fondo: #FCFBFA;
-  --fondo-alterno: #F4F1EF;
+  /* Dorado decorativo: líneas, bordes, detalles. NO usar para texto (poco contraste). */
+  --dorado: #C6A15B;
+  /* Dorado oscuro: para textos, enlaces y precios (contraste 5,2:1 o más). */
+  --dorado-texto: #7D5F17;
+
+  --fondo: #FFFCF6;          /* crema */
+  --fondo-alterno: #F7EFDF;  /* crema dorado suave */
   --superficie: #FFFFFF;
-  --texto: #2A2626;
-  --texto-suave: #625B5B;
-  --enlace: #2A2626;
-  --linea: #E6E1DE;
-  --letra-titulo: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --texto: #2B2118;          /* cacao oscuro */
+  --texto-suave: #6A5A4A;
+  --enlace: #7D5F17;
+  --linea: #EADFC8;
+  --foco: #7D5F17;
+  --letra-titulo: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+
+/* Detalles dorados propios de Lamouselinne */
+.lamouselinne .encabezado { border-bottom: 2px solid var(--dorado); }
+.lamouselinne .encabezado__volver { color: var(--texto-suave); }
+
+.lamouselinne .intro { text-align: center; padding-top: 3rem; }
+.lamouselinne .intro h1 { font-weight: 500; }
+.lamouselinne .intro p { max-width: 36rem; margin-left: auto; margin-right: auto; color: var(--texto-suave); }
+.lamouselinne .intro::after,
+.lamouselinne .categoria > h2::after,
+.lamouselinne .bloque-pedir > h2::after,
+.lamouselinne .cotizar > h2::after {
+  content: ""; display: block; width: 3rem; height: 2px; background: var(--dorado); margin-top: .6rem;
+}
+.lamouselinne .intro::after { margin: 1.25rem auto 0; }
+.lamouselinne .categoria > h2,
+.lamouselinne .bloque-pedir > h2,
+.lamouselinne .cotizar > h2 { font-weight: 500; }
+
+.lamouselinne .categorias ul { justify-content: flex-start; }
+.lamouselinne .categorias a { border-color: var(--dorado); color: var(--texto); }
+.lamouselinne .categorias a:hover { background: var(--dorado); color: var(--texto); }
+
+.lamouselinne .producto { border-color: var(--linea); transition: border-color .2s ease, box-shadow .2s ease; }
+.lamouselinne .producto:hover { border-color: var(--dorado); box-shadow: 0 8px 24px rgba(125, 95, 23, .10); }
+.lamouselinne .producto__precio { color: var(--dorado-texto); }
+
+.lamouselinne .cotizar { border-top: 2px solid var(--dorado); }
+.lamouselinne .pie { border-top: 2px solid var(--dorado); }
+.lamouselinne .pie__titulo { color: var(--texto); }
+
+@media (min-width: 56rem) {
+  .lamouselinne .categorias ul { justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lamouselinne .producto { transition: none; }
 }
