@@ -13,7 +13,7 @@
 
   "accesoPortada": {
     "foto": "portada/lamouselinne.jpg",
-    "textoFoto": "Productos de Lamouselinne",
+    "textoFoto": "Cajas de monedas de chocolate de Lamouselinne",
     "bajada": ""
   },
 
@@ -33,7 +33,7 @@
       "nombre": "Chocolates",
       "descripcion": "",
       "productos": [
-        { "nombre": "", "descripcion": "", "precio": "", "foto": "lamouselinne/chocolates-1.jpg" }
+        { "nombre": "Monedas de chocolate", "descripcion": "", "precio": "", "foto": "lamouselinne/chocolates-1.jpg" }
       ]
     },
     {
