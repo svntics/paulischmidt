@@ -1,14 +1,17 @@
 ---
 layout: base.njk
 estilo: lamouselinne
-colorTema: "#FFFCF6"
+colorTema: "#452B17"
 eleventyComputed:
   titulo: "{{ lamouselinne.seo.titulo }}"
   descripcion: "{{ lamouselinne.seo.descripcion }}"
   imagenCompartir: "{{ lamouselinne.seo.imagenCompartir }}"
 ---
 {%- set m = lamouselinne -%}
-{% include "partes/encabezado-marca.njk" %}
+<header class="portada-marca">
+  <a class="portada-marca__volver" href="/">← {{ sitio.nombre }}</a>
+  <div class="portada-marca__logo">{% logo m.logo, m.logoTexto or m.nombre, "portada-marca__img" %}</div>
+</header>
 
 <main id="contenido">
   <section class="intro" aria-labelledby="t-intro">

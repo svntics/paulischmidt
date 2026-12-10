@@ -1,17 +1,20 @@
 /* LAMOUSELINNE — colores y tipografías de la marca.
-   Color característico: DORADO (confirmado por la dueña).
-   Los tonos exactos son una propuesta: si el logo trae un dorado distinto,
-   se cambian SOLO aquí. No copiar estos valores a lakaffe.css. */
+   Colores tomados del logo: café chocolate de fondo y dorado.
+   Si cambian, se cambian SOLO aquí. No copiar estos valores a lakaffe.css. */
 :root {
-  /* Dorado decorativo: líneas, bordes, detalles. NO usar para texto (poco contraste). */
-  --dorado: #C6A15B;
-  /* Dorado oscuro: para textos, enlaces y precios (contraste 5,2:1 o más). */
+  /* Café del fondo del logo */
+  --cacao: #452B17;
+  /* Dorado del logo: líneas y detalles sobre fondo claro; texto sobre fondo café. */
+  --dorado: #C9A35A;
+  /* Dorado claro: textos sobre fondo café (contraste 7:1 aprox.) */
+  --dorado-claro: #DEC784;
+  /* Dorado oscuro: textos, enlaces y precios sobre fondo claro (contraste 5,8:1) */
   --dorado-texto: #7D5F17;
 
   --fondo: #FFFCF6;          /* crema */
   --fondo-alterno: #F7EFDF;  /* crema dorado suave */
   --superficie: #FFFFFF;
-  --texto: #2B2118;          /* cacao oscuro */
+  --texto: #452B17;          /* cacao */
   --texto-suave: #6A5A4A;
   --enlace: #7D5F17;
   --linea: #EADFC8;
@@ -19,11 +22,19 @@
   --letra-titulo: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
 }
 
-/* Detalles dorados propios de Lamouselinne */
-.lamouselinne .encabezado { border-bottom: 2px solid var(--dorado); }
-.lamouselinne .encabezado__volver { color: var(--texto-suave); }
+/* Cabecera café con el logo (el logo se muestra tal cual, sin recortar ni recolorear) */
+.portada-marca { background: var(--cacao); padding: .75rem 1rem 2rem; text-align: center; }
+.portada-marca__volver {
+  display: inline-block; float: left; color: var(--dorado-claro); text-decoration: none;
+  font-size: .9rem; padding: .5rem 0;
+}
+.portada-marca__volver:focus-visible { outline-color: var(--dorado-claro); }
+.portada-marca__logo { clear: both; padding-top: .5rem; }
+.portada-marca__img { width: min(78vw, 340px); height: auto; margin: 0 auto; }
+.portada-marca .logo-pendiente { color: var(--dorado-claro); }
 
-.lamouselinne .intro { text-align: center; padding-top: 3rem; }
+/* Detalles dorados */
+.lamouselinne .intro { text-align: center; padding-top: 2.5rem; }
 .lamouselinne .intro h1 { font-weight: 500; }
 .lamouselinne .intro p { max-width: 36rem; margin-left: auto; margin-right: auto; color: var(--texto-suave); }
 .lamouselinne .intro::after,
@@ -37,20 +48,29 @@
 .lamouselinne .bloque-pedir > h2,
 .lamouselinne .cotizar > h2 { font-weight: 500; }
 
-.lamouselinne .categorias ul { justify-content: flex-start; }
 .lamouselinne .categorias a { border-color: var(--dorado); color: var(--texto); }
-.lamouselinne .categorias a:hover { background: var(--dorado); color: var(--texto); }
+.lamouselinne .categorias a:hover { background: var(--dorado); color: var(--cacao); }
 
-.lamouselinne .producto { border-color: var(--linea); transition: border-color .2s ease, box-shadow .2s ease; }
-.lamouselinne .producto:hover { border-color: var(--dorado); box-shadow: 0 8px 24px rgba(125, 95, 23, .10); }
+.lamouselinne .producto { transition: border-color .2s ease, box-shadow .2s ease; }
+.lamouselinne .producto:hover { border-color: var(--dorado); box-shadow: 0 8px 24px rgba(69, 43, 23, .10); }
 .lamouselinne .producto__precio { color: var(--dorado-texto); }
 
 .lamouselinne .cotizar { border-top: 2px solid var(--dorado); }
-.lamouselinne .pie { border-top: 2px solid var(--dorado); }
-.lamouselinne .pie__titulo { color: var(--texto); }
+
+/* Pie café con textos dorados */
+.lamouselinne .pie {
+  max-width: none; background: var(--cacao); color: var(--dorado-claro); border-top: 0;
+  padding-left: max(1rem, calc((100% - 66rem) / 2)); padding-right: max(1rem, calc((100% - 66rem) / 2));
+}
+.lamouselinne .pie a { color: var(--dorado-claro); }
+.lamouselinne .pie a:focus-visible { outline-color: var(--dorado-claro); }
+.lamouselinne .pie__titulo { color: var(--dorado-claro); }
+.lamouselinne .pie .contacto__etiqueta,
+.lamouselinne .pie .pie__legal { color: #CDBFA8; }
 
 @media (min-width: 56rem) {
   .lamouselinne .categorias ul { justify-content: center; }
+  .portada-marca { padding: 1rem 1.5rem 2.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lamouselinne .producto { transition: none; }

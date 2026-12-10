@@ -2,7 +2,8 @@
   "_ayuda": "Contenido de la página Lamouselinne. Edita solo el texto entre comillas a la derecha de los dos puntos. Si un texto queda vacío (\"\"), el sitio muestra [PENDIENTE]. Las fotos van en la carpeta src/img/lamouselinne/ con el nombre exacto que aparece en cada producto. En \"precio\" puedes escribir, por ejemplo, \"Desde $10.000\" o \"A cotizar\".",
 
   "nombre": "Lamouselinne",
-  "logo": "logos/lamouselinne.png",
+  "logo": "logos/lamouselinne.jpg",
+  "logoTexto": "La Mouselinne, Belgian Chocolate Fudge",
 
   "seo": {
     "titulo": "Lamouselinne | Calugas, chocolates y tortas",
@@ -53,8 +54,8 @@
   },
 
   "contacto": {
-    "whatsapp": "",
-    "instagram": "",
-    "correo": ""
+    "whatsapp": "+56 9 9700 2233",
+    "instagram": "@lamouselinne",
+    "correo": "pschmidt@lakaffe.cl"
   }
 }

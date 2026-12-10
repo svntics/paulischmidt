@@ -23,7 +23,7 @@
 .acceso__foto { display: block; }
 .acceso__img, .acceso__foto .foto-pendiente { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .acceso__texto { display: grid; gap: .5rem; padding: 1.1rem 1.25rem 1.3rem; justify-items: start; }
-.acceso__logo-img { max-height: 56px; width: auto; }
+.acceso__logo-img { max-height: 88px; width: auto; border-radius: 6px; }
 .acceso__bajada { color: var(--texto-suave); }
 .acceso__ir { font-weight: 600; text-decoration: underline; text-underline-offset: .25em; }
 
