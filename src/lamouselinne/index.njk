@@ -37,6 +37,7 @@ eleventyComputed:
         <div class="producto__cuerpo">
           <h3 class="producto__nombre">{% pend p.nombre, "nombre del producto" %}</h3>
           <p class="producto__desc">{% pend p.descripcion, "descripción" %}</p>
+          {% if not (p.formato | vacio) %}<p class="producto__formato">{{ p.formato }}</p>{% endif %}
           <p class="producto__precio">{% pend p.precio, "precio de referencia o 'A cotizar'" %}</p>
         </div>
       </li>

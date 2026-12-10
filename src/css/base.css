@@ -106,6 +106,7 @@ main { display: block; }
 .producto__cuerpo { padding: 1rem 1.1rem 1.2rem; }
 .producto__nombre { margin-bottom: .3rem; }
 .producto__desc { color: var(--texto-suave); font-size: .95rem; }
+.producto__formato { font-size: .9rem; color: var(--texto-suave); margin-bottom: .25rem; }
 .producto__precio { font-weight: 600; margin: 0; }
 .bloque-pedir, .cotizar { max-width: 68rem; margin: 0 auto; padding: 2.5rem 1rem; scroll-margin-top: 4rem; }
 .pasos { padding-left: 1.3rem; }
